@@ -1,0 +1,12 @@
+Req Body: {"name":"T-Shirt","description":"Printed T-Shirts","price":"23","stock":"34","category_id":"1","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767325706515.jpg
+Req Body: {"name":"T-Shirt","description":"Printed T-shirts","price":"34","stock":"34","category_id":"1","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767325747094.webp
+Req Body: {"name":"T-Shirt","description":"Printed T-Shirts","price":"400","stock":"20","category_id":"1","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767326105591.webp
+Req Body: {"name":"Hoodies","description":"Printed Hoodies","price":"500","stock":"34","category_id":"2","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767326373903.webp
+Req Body: {"name":"Hoodies","description":"Printed Hoodies","price":"500","stock":"19","category_id":"2","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767326419414.webp
+Req Body: {"name":"Hoodies","description":"Printed Hoodies","price":"475","stock":"30","category_id":"2","fabric":"cotton","care_instructions":"free to wash "}
+Req Files: images-1767326467929.jpg
